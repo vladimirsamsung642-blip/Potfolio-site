@@ -595,6 +595,97 @@ window.PROJECTS = [
       'Спроектировать хищный, контрастный и мгновенно узнаваемый на полке визуальный образ энергетика, в котором каждый вкус легко считывается за счёт цветовой кодировки верхнего кольца и центральной иллюстрации на матовом чёрном алюминии.',
     solution:
       'Единая модульная сетка круговой этикетки объединяет центральную полигональную иллюстрацию змеи, акцидентный логотип VIPER ENERGY, блок легенды бренда и таблицу пищевой ценности. Для презентации проекта подготовлены 4 варианта реалистичных 3D-мокапов алюминиевых банок: студийная линейка 4 вкусов, обзор 360°, динамичная левитация и парная витрина «мокап + печатная развёртка».'
+  },
+  {
+    id: 'wb-cards',
+    title: 'Карточки для Wildberries',
+    subtitle: 'Продающая инфографика для маркетплейса · 2 серии по 5 слайдов',
+    badge: 'E-COM',
+    tools: 'Figma, Инфографика, WB',
+    categories: ['brand', 'sketch'],
+    client: 'Селлеры Wildberries',
+    type: 'Инфографика для маркетплейсов',
+    year: '2026',
+    linkUrl: '',
+    linkLabel: '2 серии · 10 карточек',
+    coverImage: 'assets/images/wb-cards/cover-card.jpg',
+    coverPlaceholder: 'Обложка проекта «Карточки для Wildberries»',
+    bannerImage: 'assets/images/wb-cards/cover-banner.jpg',
+    bannerPlaceholder: 'Обложка проекта «Карточки для Wildberries»',
+    slides: [
+      {
+        image: 'assets/images/wb-cards/cover-card.jpg',
+        heroImage: 'assets/images/wb-cards/cover-banner.jpg',
+        label: 'Обложка проекта',
+        fit: 'cover'
+      },
+      {
+        image: 'assets/images/wb-cards/series-01-curtain.jpg',
+        label: 'Серия 01 · Занавес-дождик (все 5 слайдов)',
+        fit: 'contain'
+      },
+      {
+        image: 'assets/images/wb-cards/series-02-tree.jpg',
+        label: 'Серия 02 · Ёлочка-непоседа (все 5 слайдов)',
+        fit: 'contain'
+      },
+      {
+        image: 'assets/images/wb-cards/curtain-01-main.jpg',
+        label: 'Занавес-дождик · 01 Главная обложка',
+        fit: 'contain'
+      },
+      {
+        image: 'assets/images/wb-cards/curtain-02-benefits.jpg',
+        label: 'Занавес-дождик · 02 Эффектный декор',
+        fit: 'contain'
+      },
+      {
+        image: 'assets/images/wb-cards/curtain-03-interior.jpg',
+        label: 'Занавес-дождик · 03 Фотозона дома',
+        fit: 'contain'
+      },
+      {
+        image: 'assets/images/wb-cards/curtain-04-mount.jpg',
+        label: 'Занавес-дождик · 04 Простой монтаж',
+        fit: 'contain'
+      },
+      {
+        image: 'assets/images/wb-cards/curtain-05-size.jpg',
+        label: 'Занавес-дождик · 05 Размеры и комплектация',
+        fit: 'contain'
+      },
+      {
+        image: 'assets/images/wb-cards/tree-01-main.jpg',
+        label: 'Ёлочка-непоседа · 01 Главная обложка',
+        fit: 'contain'
+      },
+      {
+        image: 'assets/images/wb-cards/tree-02-poses.jpg',
+        label: 'Ёлочка-непоседа · 02 Подвижные элементы',
+        fit: 'contain'
+      },
+      {
+        image: 'assets/images/wb-cards/tree-03-interior.jpg',
+        label: 'Ёлочка-непоседа · 03 В интерьере',
+        fit: 'contain'
+      },
+      {
+        image: 'assets/images/wb-cards/tree-04-details.jpg',
+        label: 'Ёлочка-непоседа · 04 Ракурсы и материал',
+        fit: 'contain'
+      },
+      {
+        image: 'assets/images/wb-cards/tree-05-pack.jpg',
+        label: 'Ёлочка-непоседа · 05 Комплектация и упаковка',
+        fit: 'contain'
+      }
+    ],
+    context:
+      'Разработка комплектов продающей инфографики для карточек товаров на маркетплейсе Wildberries (2026): серия из 5 слайдов для набора фольгированных занавесов-дождиков для фотозоны (20 шт.) и серия из 5 слайдов для новогоднего 3D-декора «Ёлочка-непоседа» из PLA-пластика.',
+    problem:
+      'В перегруженной поисковой выдаче маркетплейса покупатель принимает решение о клике за доли секунды. Необходимо было выстроить чёткую визуальную иерархию главного оффера на обложке и провести пользователя по 5-шаговой воронке внутри карточки без визуального шума.',
+    solution:
+      'Для каждого товара спроектирована воронка из 5 карточек формата 3:4: 1) контрастная обложка с крупным заголовком и ключевыми триггерами; 2) разбор конструктивных преимуществ с выносками; 3) наглядная демонстрация в праздничном интерьере; 4) инструкция по монтажу, деталям и материалу; 5) точные габариты и состав заказа в защитной коробке.'
   }
 ];
 
